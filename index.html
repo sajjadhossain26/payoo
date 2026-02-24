@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Payoo Mobile Banking</title>
+    <link rel="shortcut icon" href="./assets/logo.png" type="image/x-icon" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/daisyui@5"
+      rel="stylesheet"
+      type="text/css"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <!-- Font family -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&family=Outfit:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <style>
+      * {
+        font-family: "Outfit", sans-serif;
+      }
+    </style>
+  </head>
+  <body class="min-h-screen max-w-md mx-auto bg-slate-200">
+    <section class="login max-w-md mx-auto text-center">
+      <div class="logo mx-auto w-[180px] pt-[20px] mb-[10px]">
+        <img src="./assets/Logo-full.png" alt="" />
+      </div>
+      <div class="form w-[80%] mx-auto">
+        <div
+          class="card bg-base-100 w-full max-w-sm shrink-0 shadow rounded-xl"
+        >
+          <div class="card-body">
+            <fieldset class="fieldset">
+              <label class="label font-bold text-neutral">Mobile Number</label>
+              <input
+                type="text"
+                id="number"
+                maxlength="11"
+                minlength="11"
+                required
+                class="input rounded-full"
+                placeholder="Enter 11 Digit Number"
+              />
+              <label class="label text-neutral font-bold">4 Digit Pin</label>
+              <input
+                type="password"
+                id="password"
+                required
+                class="input rounded-full"
+                placeholder="Enter 4 Digit Password..."
+              />
+              <div><a class="link link-hover">Forgot password?</a></div>
+              <button id="login" class="btn btn-primary rounded-full mt-4">
+                Login
+              </button>
+            </fieldset>
+          </div>
+        </div>
+      </div>
+    </section>
+    <script src="login.js"></script>
+  </body>
+</html>
